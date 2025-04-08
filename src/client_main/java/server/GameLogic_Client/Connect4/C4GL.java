@@ -1,4 +1,4 @@
-/*package client_main.java.GameLogic_Client.Connect4;
+package server.GameLogic_Client.Connect4;/*package client_main.java.GameLogic_Client.Connect4;
 
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
